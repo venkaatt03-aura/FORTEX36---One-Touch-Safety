@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Alert Bracelet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Emergency Alert System</h1>
+            <p class="subtitle">Press and hold the button for 2-3 seconds to activate emergency response</p>
+        </header>
+        
+        <div id="home-screen" class="screen active">
+            <div class="bracelet-visual">
+                <div class="bracelet">
+                    <div class="bracelet-ring"></div>
+                    <button id="emergency-btn" class="emergency-button">
+                        EMERGENCY
+                        <div class="progress-circle">
+                            <svg>
+                                <circle cx="50%" cy="50%" r="45%"></circle>
+                            </svg>
+                        </div>
+                    </button>
+                </div>
+            </div>
+            <div class="instructions">
+                <p><strong>Instructions:</strong></p>
+                <ul>
+                    <li>Place your finger on the EMERGENCY button</li>
+                    <li>Hold for 2-3 seconds until activation</li>
+                    <li>Your location will be shared with emergency services</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div id="alert-screen" class="screen">
+            <h2>EMERGENCY ALERT ACTIVATED</h2>
+            <div class="alert-info">
+                <div class="location-info">
+                    <p><strong>Your Location:</strong></p>
+                    <div id="location-display">Getting location...</div>
+                    <p class="location-coords" id="location-coords"></p>
+                </div>
+                <div class="dispatch-info">
+                    <p><strong>Dispatch Status:</strong></p>
+                    <ul>
+                        <li>🚔 Nearest Police Station: <span id="police-station">Locating...</span></li>
+                        <li>🚑 Nearest Hospital: <span id="hospital">Locating...</span></li>
+                    </ul>
+                </div>
+                <div class="emergency-contacts">
+                    <p><strong>Immediate Actions:</strong></p>
+                    <a href="tel:911" class="contact-btn">Call Emergency (911)</a>
+                    <p class="note">Stay calm. Help is on the way. Do not move if injured.</p>
+                </div>
+            </div>
+            <button id="reset-btn" class="reset-btn">Reset & Return Home</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
